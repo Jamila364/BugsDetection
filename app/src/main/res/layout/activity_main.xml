@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🐞 BugLens"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#17243A"
+            android:layout_marginTop="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AI Powered Code Bug Detector"
+            android:textSize="16sp"
+            android:textColor="#64748B"
+            android:layout_marginTop="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Programming Language"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#17243A"
+            android:layout_marginTop="30dp"/>
+
+        <Spinner
+            android:id="@+id/languageSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Paste Your Code Here"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#17243A"
+            android:layout_marginTop="25dp"/>
+
+        <EditText
+            android:id="@+id/codeInput"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:gravity="top|start"
+            android:hint="Paste your Java, Python or C++ code here..."
+            android:padding="14dp"
+            android:textSize="14sp"
+            android:fontFamily="monospace"
+            android:background="#FFFFFF"
+            android:inputType="textMultiLine|textNoSuggestions"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/detectButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Detect Bugs"
+            android:textAllCaps="false"
+            android:textSize="17sp"
+            android:layout_marginTop="22dp"
+            android:backgroundTint="#16A34A"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Detection Results"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="#17243A"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:id="@+id/resultText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your bug detection results will appear here."
+            android:textSize="15sp"
+            android:textColor="#475569"
+            android:background="#FFFFFF"
+            android:padding="15dp"
+            android:layout_marginTop="10dp"
+            android:minHeight="100dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
