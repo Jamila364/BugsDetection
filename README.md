@@ -2,13 +2,13 @@
 
 # BugLens
 
-**An Android app that uses a small on-device AI model to tell what kind of bug you have.**
+
 
 </div>
 
 ## About
 
-BugLens (project name: BugsDetection) is an Android app written in Java. You type or paste text, tap **Detect Bugs**, and the app predicts the bug type with a confidence percentage. The model is a TensorFlow Lite file bundled inside the app, so everything runs on the phone and no internet connection is needed.
+BugLens (project name: BugsDetection) is an Android app written in Java. You type or paste text, tap Detect Bugs, and the app predicts the bug type with a confidence percentage. The model is a TensorFlow Lite file bundled inside the app, so everything runs on the phone and no internet connection is needed.
 
 ## Bug types it detects
 
@@ -57,14 +57,3 @@ The app turns the first 12 words of your text into numbers using a built-in voca
 | `assets/buglens_vocab.json` | Word list the model understands |
 | `assets/buglens_labels.json` | The five bug types and the maximum input length |
 
-## Run it
-
-1. Install Android Studio and open the project folder (the one that contains `settings.gradle`).
-2. Wait for the Gradle sync to finish. The first sync needs internet.
-3. Choose an emulator or a connected Android phone and press **Run**.
-
-## Ideas for next steps
-
-- Train on real code snippets, not only error messages
-- Use the selected language as part of the prediction
-- Show a short fix suggestion for each bug type
